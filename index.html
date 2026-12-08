@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PUCCA — 11:11 / Lo que toca el alma no se olvida</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=DM+Mono:wght@300;400&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+:root{--bg:#09080b;--panel:#151219;--paper:#e9e0e7;--muted:#b8adb9;--plum:#604866;--lilac:#c7adcb;--line:#bca7c044}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font-family:Manrope,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+#ambience{position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 75% 12%,#60466666,transparent 34%),radial-gradient(ellipse at 10% 75%,#784e4b2b,transparent 38%),linear-gradient(145deg,#151119,#08070a 65%)}
+#city{position:fixed;inset:auto 0 0;height:38vh;z-index:-2;opacity:.23;pointer-events:none;background:linear-gradient(transparent,#050407),repeating-linear-gradient(90deg,transparent 0 3.4%,#28212d 3.5% 4.8%,transparent 4.9% 7.2%);clip-path:polygon(0 32%,5% 32%,5% 14%,9% 14%,9% 40%,15% 40%,15% 0,21% 0,21% 31%,28% 31%,28% 17%,33% 17%,33% 45%,40% 45%,40% 8%,46% 8%,46% 38%,53% 38%,53% 22%,59% 22%,59% 42%,66% 42%,66% 5%,72% 5%,72% 34%,80% 34%,80% 16%,85% 16%,85% 43%,92% 43%,92% 20%,97% 20%,97% 35%,100% 35%,100% 100%,0 100%)}
+header{position:fixed;z-index:25;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:17px 5vw;background:linear-gradient(#09080be8,transparent);backdrop-filter:blur(8px)}
+.brand{font:10px 'DM Mono',monospace;letter-spacing:.24em;color:#c5b8c8}.brand b{color:#fff;font-weight:400}
+button{font:10px 'DM Mono',monospace;letter-spacing:.12em;color:#eee;background:#ffffff0b;border:1px solid #b9a5bd66;padding:12px 16px;cursor:pointer;transition:.3s}button:hover{background:#7b5c8050;border-color:#d8c3dd;transform:translateY(-2px)}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;padding:130px 9vw 100px;overflow:hidden}
+.hero:after{content:"";position:absolute;right:7%;top:16%;width:min(41vw,500px);aspect-ratio:1;border:1px solid #c6b4c52a;border-radius:50%;box-shadow:0 0 100px #8b669122,inset 0 0 80px #8b669111}
+.hero-inner{position:relative;z-index:3;max-width:760px}.kicker{font:10px 'DM Mono',monospace;letter-spacing:.32em;color:#b99fc1;text-transform:uppercase}
+h1{font:800 clamp(82px,17vw,200px)/.75 'Barlow Condensed',sans-serif;letter-spacing:-.04em;margin:28px 0 18px;color:#eee7e2;text-shadow:5px 7px 0 #4d3a50,0 0 38px #b18ac52a}h1 span{color:#a68caf}
+.hero-line{font:italic clamp(22px,3.3vw,39px) 'Playfair Display',serif;color:#e0d1df;margin:30px 0 18px}.hero-copy{max-width:465px;font-size:12px;line-height:2;color:#bdb4bd}
+.stamp{position:absolute;right:10%;top:29%;z-index:4;width:160px;height:160px;border:1px solid #d5c5d477;border-radius:50%;display:grid;place-items:center;transform:rotate(12deg);color:#e4d7e4;text-align:center;font:11px 'DM Mono',monospace;letter-spacing:.18em;box-shadow:0 0 40px #a985b51c,inset 0 0 30px #a985b51a}
+.stamp strong{font:500 48px 'Barlow Condensed',sans-serif;display:block;letter-spacing:.02em}
+.tape{position:absolute;right:12%;bottom:11%;width:220px;height:140px;background:linear-gradient(145deg,#28232d,#111015);border:1px solid #a99bad66;border-radius:8px;transform:rotate(-8deg);box-shadow:15px 22px 50px #0009;z-index:4;padding:12px}
+.tape-label{position:relative;background:#c8b8c5;color:#201a22;padding:8px 9px;font:10px 'DM Mono',monospace;letter-spacing:.1em}.cassette-art{height:62px;margin-top:7px;padding:0;position:relative;overflow:hidden;border:1px solid #bca7c077;background:#17131b;color:#fff}.cassette-art img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 44%;filter:saturate(.88)}.cassette-art span{position:absolute;left:0;right:0;bottom:0;padding:5px 6px;background:linear-gradient(transparent,#09070bdc);font:7px 'DM Mono',monospace;letter-spacing:.08em;color:#fff;text-align:center}
+.reels{display:flex;justify-content:space-around;align-items:center;margin-top:14px}.reel{width:40px;height:40px;border:5px double #827787;border-radius:50%;background:radial-gradient(circle,#a89baa 0 3px,#38323c 4px 8px,#a89baa 9px 10px,transparent 11px)}.playing .reel{animation:spin 2s linear infinite}.playing .reel:nth-child(2){animation-direction:reverse}@keyframes spin{to{transform:rotate(360deg)}}
+.scroll{position:absolute;bottom:27px;left:9vw;color:#938894;font:9px 'DM Mono',monospace;letter-spacing:.25em}
+section{padding:100px 8vw;position:relative}.section-top{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #b8a6ba44;padding-bottom:18px;margin-bottom:34px}.section-top small{font:10px 'DM Mono',monospace;color:#b79bc0;letter-spacing:.22em}.section-top h2{font:500 clamp(35px,6vw,68px) 'Barlow Condensed',sans-serif;letter-spacing:.02em;margin:0}
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.story{min-height:220px;padding:27px;border:1px solid #b9a5bd3b;background:linear-gradient(140deg,#ffffff0b,#4b354b12);position:relative;overflow:hidden;cursor:pointer;transition:.35s}.story:hover{transform:translateY(-5px);border-color:#c9a9d2a0;background:#ffffff10}.story:after{content:attr(data-mark);position:absolute;right:12px;bottom:-32px;font:900 150px 'Barlow Condensed',sans-serif;color:#c2a9c40c}.story .index{font:10px 'DM Mono',monospace;color:#b99bc2;letter-spacing:.2em}.story h3{font:500 35px 'Barlow Condensed',sans-serif;margin:25px 0 8px}.story p{max-width:420px;font-size:12px;line-height:1.9;color:#bdb3bd}
+.quote{max-width:850px;margin:0 auto;border-left:2px solid #9a789f;padding:12px 0 12px 30px}.quote p{font:italic clamp(26px,4vw,48px)/1.35 'Playfair Display',serif;margin:0;color:#e9dfe9}.quote small{display:block;margin-top:25px;font:10px 'DM Mono',monospace;letter-spacing:.24em;color:#a98eaf}
+.music-section{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.album-art{aspect-ratio:1;max-width:420px;width:100%;margin:auto;position:relative;background:linear-gradient(145deg,#302633,#100e13 65%);border:1px solid #bca7c055;box-shadow:18px 20px 55px #0009;display:grid;place-items:center;overflow:hidden}
+.album-art:before,.album-art:after{content:"";position:absolute;border:1px solid #c7b4c733;border-radius:50%;width:82%;aspect-ratio:1;box-shadow:0 0 60px #a47ca822}.album-art:after{width:58%;border-color:#d7c7d755}
+.album-word{position:relative;z-index:2;text-align:center;font:800 clamp(38px,7vw,76px)/.85 'Barlow Condensed',sans-serif;letter-spacing:-.02em;text-shadow:3px 4px #4a364d}.album-word small{display:block;font:10px 'DM Mono',monospace;letter-spacing:.35em;margin-top:17px;color:#c4b2c8;text-shadow:none}
+.music-copy h2{font:500 clamp(40px,6vw,70px)/.9 'Barlow Condensed',sans-serif;margin:0 0 18px}.music-copy p{font-size:12px;line-height:2;color:#bdb3bd}
+.playerbox{margin-top:24px;padding:17px;border:1px solid #b9a5bd55;background:#ffffff08}.playerbox label{display:block;font:10px 'DM Mono',monospace;letter-spacing:.18em;color:#d6c4d9;margin-bottom:12px}.playerbox audio{width:100%;height:34px}.playerhint{font:9px 'DM Mono',monospace;color:#988b9b;margin-top:9px}
+.visualizer{height:72px;display:flex;align-items:center;justify-content:center;gap:4px;margin-top:13px;opacity:.85}.visualizer i{display:block;width:3px;height:5px;border-radius:5px;background:linear-gradient(#e1cbe5,#80618a);transition:height .08s}
+.memories{border:1px solid #bca7c044;padding:24px;background:#ffffff06}.photo-count{font:9px 'DM Mono',monospace;color:#b99fc1;margin-top:12px;letter-spacing:.1em}.memories-head{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.memories-head p{font-size:11px;color:#b8adb9;line-height:1.8}.upload{display:inline-block;padding:12px 15px;border:1px solid #b9a5bd66;font:10px 'DM Mono',monospace;letter-spacing:.1em;cursor:pointer}.upload input{display:none}.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.photo{aspect-ratio:3/4;background:linear-gradient(145deg,#302a34,#17131b);border:1px solid #a99bad55;position:relative;overflow:hidden;transform:rotate(var(--rot));box-shadow:7px 9px 20px #0008}.photo img,.photo video{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.75)}.photo video{background:#08070a;filter:none}.photo video::-webkit-media-controls{opacity:1}.photo span{position:absolute;bottom:0;left:0;right:0;background:#09080bc9;padding:8px;font:9px 'DM Mono',monospace;text-align:center;color:#e2d7e2}
+.letter-wrap{max-width:780px;margin:auto;perspective:1000px}.envelope{border:1px solid #bca7c066;background:linear-gradient(145deg,#211a25,#100d13);padding:38px;text-align:center;position:relative;box-shadow:0 25px 65px #0008}.envelope:before{content:"";position:absolute;inset:10px;border:1px solid #bca7c022;pointer-events:none}.seal{width:54px;height:54px;border-radius:50%;margin:0 auto 20px;background:radial-gradient(circle at 35% 30%,#d7c2d8,#6d536f 65%,#332638);display:grid;place-items:center;color:#241b29;font:18px 'Playfair Display',serif;box-shadow:0 0 30px #b58bc633}.envelope h2{font:italic 32px 'Playfair Display',serif;font-weight:400;margin:0 0 14px}.envelope p{font-size:12px;line-height:2;color:#c3b7c5;max-width:520px;margin:0 auto 22px}
+.end{max-width:850px;margin:auto;text-align:center;padding:65px 24px;border:1px solid #bca7c044;background:linear-gradient(145deg,#ffffff0a,#563b581c);position:relative}.end .big{font:800 clamp(70px,13vw,140px)/.8 'Barlow Condensed',sans-serif;color:#e8dfe7;text-shadow:4px 5px #4d394f}.end h2{font:italic 26px 'Playfair Display',serif;font-weight:400;margin:30px 0 10px}.end p{font-size:12px;line-height:2;color:#c3b7c5;max-width:530px;margin:0 auto 25px}
+footer{text-align:center;padding:55px 20px 70px;font:9px 'DM Mono',monospace;letter-spacing:.25em;color:#837886}
+.modal{position:fixed;inset:0;z-index:40;background:#050407e8;backdrop-filter:blur(12px);display:none;place-items:center;padding:20px}.modal.show{display:grid}.modal-card{max-width:560px;width:100%;padding:38px 30px;background:#17131b;border:1px solid #bca7c066;position:relative}.modal-card h3{font:500 42px 'Barlow Condensed',sans-serif;margin:0 0 14px}.modal-card p{font-size:13px;line-height:2;color:#cfc4d0}.close{position:absolute;right:12px;top:10px;border:0;background:none;font-size:22px}
+#secret{position:fixed;right:14px;bottom:12px;z-index:5;width:24px;height:24px;border:0;padding:0;background:transparent;color:#c7b4c7;opacity:.13;font-size:14px}#secret:hover{opacity:.8;transform:none}
+#secretModal .modal-card{text-align:center}#secretModal h3{font:italic 32px 'Playfair Display',serif}
+
+.portrait-frame{position:absolute;right:10%;top:49%;z-index:5;width:clamp(125px,14vw,190px);padding:9px 9px 28px;background:#e5dce5;color:#211a24;transform:rotate(5deg);box-shadow:12px 18px 40px #0009;border:1px solid #c7b6ca}.portrait-frame img{display:block;width:100%;height:clamp(145px,17vw,225px);object-fit:cover;object-position:center}.portrait-frame span{position:absolute;bottom:8px;left:0;right:0;text-align:center;font:7px 'DM Mono',monospace;letter-spacing:.08em;color:#332837}
+@media(max-width:720px){.portrait-frame{right:7%;top:auto;bottom:23%;width:115px;padding:6px 6px 23px}.portrait-frame img{height:125px}.portrait-frame span{font-size:6px;bottom:6px}}
+@media(max-width:720px){.hero{padding:120px 7vw 210px}.hero:after{width:65vw;right:-15%;top:23%}.stamp{width:112px;height:112px;right:8%;top:19%;font-size:8px}.stamp strong{font-size:32px}.tape{width:175px;height:115px;right:8%;bottom:8%}.reel{width:30px;height:30px}.story-grid,.music-section{grid-template-columns:1fr}.story{min-height:190px}section{padding:75px 7vw}.scroll{left:7vw}.photo-grid{grid-template-columns:repeat(2,1fr)}.envelope{padding:30px 20px}}
+
+#opening{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 38%,#38263d 0%,#130f17 42%,#070609 100%);display:grid;place-items:center;padding:24px;transition:opacity .8s ease,visibility .8s ease}
+#opening.leaving{opacity:0;visibility:hidden;pointer-events:none}
+.opening-card{width:min(560px,100%);text-align:center;padding:42px 28px;border:1px solid #bca7c055;background:linear-gradient(145deg,#ffffff0b,#4b354b22);box-shadow:0 25px 90px #000a;position:relative}
+.opening-card:before{content:"";position:absolute;inset:10px;border:1px solid #bca7c022;pointer-events:none}
+.opening-kicker{font:10px 'DM Mono',monospace;letter-spacing:.3em;color:#b99fc1}
+.opening-number{font:800 clamp(82px,19vw,145px)/.9 'Barlow Condensed',sans-serif;color:#eee7e2;text-shadow:5px 7px 0 #4d3a50,0 0 38px #b18ac52a;margin:22px 0}
+.opening-card h2{font:italic clamp(21px,4vw,30px) 'Playfair Display',serif;font-weight:400;margin:12px 0;color:#e0d1df}
+.opening-card p{font-size:11px;line-height:1.9;color:#bdb4bd;margin:18px auto 25px;max-width:380px}
+#enterWithMusic{padding:15px 23px;background:#745a7d55;border-color:#c9a9d2a0}
+#songFile{display:none}.song-pick{display:inline-block;margin:0 0 13px;padding:10px 14px;border:1px solid #bca7c077;color:#d9c9dc;font:9px 'DM Mono',monospace;letter-spacing:.12em;cursor:pointer}.song-status{font:9px 'DM Mono',monospace;color:#b99fc1;min-height:16px;margin:8px 0 4px}
+#openingError{min-height:18px;margin-top:13px;font:10px 'DM Mono',monospace;color:#e4a6b7}
+
+</style>
+</head>
+<body>
+<div id="ambience"></div><div id="city"></div>
+<header><div class="brand">PUCCA <b>///</b> 11:11 <b>—</b> EDICIÓN PERSONAL</div><button id="musicTop">♫　IR A LA CANCIÓN</button></header>
+
+<div id="opening">
+ <div class="opening-card">
+  <div class="opening-kicker">PUCCA　/　EDICIÓN PERSONAL</div>
+  <div class="opening-number">11:11</div>
+  <h2>Lo que toca el alma no se olvida.</h2>
+  <p>Antes de comenzar, quiero que esta pequeña historia tenga su propia banda sonora.</p>
+  <div class="song-status" id="songStatus">SÁBANAS BLANCAS · LA SANTA GRIFA</div>
+  <button id="enterWithMusic">♫　ENTRAR Y REPRODUCIR</button>
+  <div id="openingError"></div>
+  <div style="font:9px 'DM Mono',monospace;letter-spacing:.18em;color:#857989;margin-top:12px">UNA CANCIÓN · UN RECUERDO · PARA PUCCA</div>
+ </div>
+</div>
+
+<main>
+<section class="hero">
+ <div class="hero-inner"><div class="kicker">Una noche · una señal · una historia</div><h1>11<span>:</span>11</h1>
+  <div class="hero-line">Lo que toca el alma no se olvida.</div>
+  <div class="kicker" style="margin:18px 0 12px">05.08.2026　／　11.11.2026</div>
+  <p class="hero-copy">Entre luces lejanas, noches largas y miles de caminos, hay personas que dejan una marca distinta. Esta pequeña edición está hecha para ti, Pucca.</p>
+  <button onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">ENTRAR A ESTA HISTORIA　↘</button>
+ </div>
+ <div class="stamp">UNA HORA<br><strong>11:11</strong>UN RECUERDO</div>
+ <div class="tape" id="cassette"><div class="tape-label">SIDE A — PARA PUCCA <span style="float:right">11:11</span></div><div class="cassette-art cover-art"><img src="https://i.ytimg.com/vi/9UKSDdlFx7c/sddefault.jpg" alt="Imagen de Sábanas Blancas de La Santa Grifa"><span>LA SANTA GRIFA · SÁBANAS BLANCAS</span></div><div class="reels"><div class="reel"></div><div style="font:9px 'DM Mono';color:#c9bbc9;letter-spacing:.12em">PLAY<br>REPEAT</div><div class="reel"></div></div></div>
+ <div class="scroll">SIGUE BAJANDO　/　LA HISTORIA CONTINÚA</div>
+</section>
+<section id="historia"><div class="section-top"><small>01 / ARCHIVO PERSONAL</small><h2>Fragmentos de nosotros</h2></div>
+ <div class="story-grid">
+  <article class="story" data-mark="01" data-title="El 11:11" data-text="Hay horas que pasan desapercibidas y otras que se quedan contigo. Para mí, el 11:11 fue algo q tu me enseñaste, q se convirtió en el comienzo de nuestra historia, el comienzo de algo que no quiero q acabe"><div class="index">NOTA 001 — EL COMIENZO</div><h3>La hora que se quedó</h3><p>Un número repetido. Un instante especial. Una historia que empezó a tener sentido.</p></article>
+  <article class="story" data-mark="02" data-title="Los detalles" data-text="No todo lo importante tiene que ser grande. a veces son nuestras pequeñas conversaciones, las enojadas, las insultadas y esos pequeños momentos  los que terminan ocupando un lugar enorme en mi corazón.."><div class="index">NOTA 002 — LOS DETALLES</div><h3>Lo que guardo</h3><p>Conversaciones, bromas y pequeños momentos que guardo en mi corazón.</p></article>
+  <article class="story" data-mark="03" data-title="Una nueva página" data-text="No quiero escribir el futuro como si ya estuviera decidido. Prefiero crearlo contigo como una página abierta, con espacio para reír, aprender de nosotros mismos, compartir y crear recuerdos nuevos q perduren para siempre, sin apurar nada mi china."><div class="index">NOTA 003 — LO QUE VIENE</div><h3>La página siguiente</h3><p>Una página abierta para seguir creando recuerdos contigo, sin apurar nada.</p></article>
+  <article class="story" data-mark="04" data-title="Para Pucca" data-text="Esta página no busca ser perfecta. Está hecha con detalles q solo tu entenderías, de una canción que elegí pensando en ti y de una hora que para nosotros tiene un significado hermoso. Ojalá al verla puedas entender el cariño y el amor con el que la preparé para ti."><div class="index">NOTA 004 — DEDICATORIA</div><h3>Hecho para ti</h3><p>Una pequeña pieza de mi mundo, preparada pensando en ti.</p></article>
+ </div>
+</section>
+<section><div class="section-top"><small>02 / FOTOGRAMAS</small><h2>Un álbum sin prisa</h2></div>
+ <div class="memories"><div class="memories-head"><p>12 videos integrados, como una vieja colección de fotogramas.</p><label class="upload">＋ CAMBIAR VIDEOS<input id="photos" type="file" accept="video/*" multiple></label></div><div class="photo-count" id="photoCount">0 / 11 RECUERDOS</div><div class="photo-grid" id="photoGrid"></div></div></div>
+</section>
+<section><div class="quote"><p>“Lo que toca el alma no se olvida.”</p><small>11:11　/　PARA PUCCA</small></div></section>
+<section class="music-section" id="musica">
+ <div class="album-art"><div class="album-word">SÁBANAS<br>BLANCAS<small>LA SANTA GRIFA　/　PLAY SIDE A</small></div></div>
+ <div class="music-copy"><div class="kicker">03 / LA CANCIÓN</div><h2>Que suene<br>nuestra noche.</h2><p>Una canción para acompañar este pequeño rincón. Dale play y deja que la página siga su propio ritmo.</p>
+  <div class="playerbox"><label>LA SANTA GRIFA — SÁBANAS BLANCAS</label><audio id="song" controls preload="auto"><source src="sabanas-blancas.mp3" type="audio/mpeg">Tu navegador no admite audio HTML5.</audio><div class="playerhint" id="audioHint">El MP3 debe estar en la misma carpeta que este archivo HTML.</div><div class="visualizer" id="visualizer" aria-label="Visualizador de música"></div></div>
+ </div>
+</section>
+<section><div class="section-top"><small>04 / CORRESPONDENCIA</small><h2>Una carta para ti</h2></div><div class="letter-wrap"><div class="envelope"><div class="seal">P</div><h2>PARA TI</h2><p>Pucca, esta frase la utilizas tantas veces q se q tiene un valor muy importante para ti y por eso es q hice este pequeño espacio pensando en ti. Nuestro 11:11 siempre tendrá un significado especial para mí, y quería convertirlo en algo que pudieras abrir, recorrer y guardar como un recuerdo bonito. Se q siempre tenemos altibajos pero siempre hayamos la manera de encontrarnos y seguir escribiendo nuestra historia, Gracias por formar parte de la mia y quiero q sepas sin importar lo q me cueste, me ganare tu confianza mi amor, por q creme q ahora esa es mi meta mas grande luego siguen nuestras R6. Ojalá sigamos sumando momentos que valga la pena recordar mi chinita, esto fue echo con mucho amor para ti. ♡</p><button id="openLetter">ABRIR LA CARTA　✦</button></div></div></section>
+<section><div class="section-top"><small>05 / UN MES, 11:11</small><h2>Un mes desde que volvimos a elegirnos</h2></div><div class="end" style="position:relative;overflow:hidden"><div class="kicker">11.11 — 11.12 · NUESTRO PRIMER MES</div><div class="big">♡</div><h2>Un mes de nosotros</h2><p>Mi china, este 11:11 no es solo una fecha: es un mes desde que volvimos a encontrarnos y decidimos seguir escribiendo nuestra historia. No todo tiene que ser perfecto; quiero que sigamos aprendiendo, cuidándonos y creando recuerdos a nuestra manera, sin apurar nada. Gracias por este primer mes, por cada pequeño momento y por ser tú. Ojalá sea el primero de muchos que podamos guardar juntitos. Te amo, mi chinita pelirroja de ojitos bonitos. ♡</p></div></section>
+<section><div class="end"><div class="kicker">06 / ÚLTIMA NOTA</div><div class="big">11:11</div><h2>GUARDAR ESTE INSTANTE</h2><p>Que siempre estemos el uno para el otro y q nunca nos falte nada, yo confio en ti y se q pronto tu confiaras en mi, se q es difícil pero tengo la ayuda de Dios y de cada 11:11 q pido por ti, te amo mi chinita pelirroja de ojitos bonitos nunca lo dudes. ♡</p><button id="finish">GUARDAR ESTE INSTANTE　✦</button></div></section>
+</main>
+<footer>UNA PÁGINA HECHA CON CARIÑO　·　PUCCA　·　11:11</footer>
+<button id="secret" aria-label="detalle secreto">✦</button>
+<div class="modal" id="modal"><div class="modal-card"><button class="close" id="close">×</button><div class="kicker">ARCHIVO ABIERTO</div><h3 id="mt"></h3><p id="mp"></p></div></div>
+<div class="modal" id="secretModal"><div class="modal-card"><button class="close" id="secretClose">×</button><div class="kicker">ESTO ERA SOLO PARA TI</div><h3>Si encontraste esto…</h3><p>Pucca, entre todas las páginas que podía hacer, quise dejar una pequeña escondida para ti. No tiene grandes efectos ni necesita explicación: solo quería que supieras que pensé hasta en los detalles que quizá nadie más notaría. Y si llegaste hasta aquí, encontraste uno de ellos. ♡<br><br>— 11:11</p></div></div>
+<script>
+const modal=document.getElementById('modal');function show(t,p){document.getElementById('mt').textContent=t;document.getElementById('mp').textContent=p;modal.classList.add('show')}
+document.querySelectorAll('.story').forEach(c=>c.addEventListener('click',()=>show(c.dataset.title,c.dataset.text)));
+document.getElementById('close').onclick=()=>modal.classList.remove('show');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.getElementById('openLetter').onclick=()=>show('PARA TI','Pucca, esta frase la utilizas tantas veces q se q tiene un valor muy importante para ti y por eso es q hice este pequeño espacio pensando en ti. Nuestro 11:11 siempre tendrá un significado especial para mí, y quería convertirlo en algo que pudieras abrir, recorrer y guardar como un recuerdo bonito. Se q siempre tenemos altibajos pero siempre hayamos la manera de encontrarnos y seguir escribiendo nuestra historia, Gracias por formar parte de la mia y quiero q sepas sin importar lo q me cueste, me ganare tu confianza mi amor, por q creme q ahora esa es mi meta mas grande luego siguen nuestras R6. Ojalá sigamos sumando momentos que valga la pena recordar mi chinita, esto fue echo con mucho amor para ti. ♡');
+document.getElementById('finish').onclick=()=>show('GUARDAR ESTE INSTANTE','Que siempre estemos el uno para el otro y q nunca nos falte nada, yo confio en ti y se q pronto tu confiaras en mi, se q es difícil pero tengo la ayuda de Dios y de cada 11:11 q pido por ti, te amo mi chinita pelirroja de ojitos bonitos nunca lo dudes. ♡');
+document.getElementById('musicTop').onclick=()=>document.getElementById('musica').scrollIntoView({behavior:'smooth'});
+const embeddedMemories=[{name:'video1 (1).mp4',src:'./video1%20(1).mp4'},
+{name:'video1 (2).mp4',src:'./video1%20(2).mp4'},
+{name:'video1 (3).mp4',src:'./video1%20(3).mp4'},
+{name:'video1 (4).mp4',src:'./video1%20(4).mp4'},
+{name:'video1 (5).mp4',src:'./video1%20(5).mp4'},
+{name:'video1 (6).mp4',src:'./video1%20(6).mp4'},
+{name:'video1 (7).mp4',src:'./video1%20(7).mp4'},
+{name:'video1 (8).mp4',src:'./video1%20(8).mp4'},
+{name:'video1 (9).mp4',src:'./video1%20(9).mp4'},
+{name:'video1 (10).mp4',src:'./video1%20(10).mp4'},
+{name:'video1 (11).mp4',src:'./video1%20(11).mp4'},
+{name:'video1 (12).mp4',src:'./video1%20(12).mp4'}];
+const photoInput=document.getElementById('photos'),photoGrid=document.getElementById('photoGrid'),photoCount=document.getElementById('photoCount');let memoryUrls=[];
+function renderMemories(items){
+ memoryUrls.forEach(url=>URL.revokeObjectURL(url));memoryUrls=[];
+ photoGrid.innerHTML='';
+ items.slice(0,12).forEach((item,i)=>{
+  const card=document.createElement('div');card.className='photo';card.style.setProperty('--rot',`${(i%2?1:-1)*(1+(i%3))}deg`);
+  const isVideo=item.file?item.file.type.startsWith('video/'):(/\.(mp4|webm|ogg)(?:[?#].*)?$/i).test(item.src);
+  let media;
+  if(isVideo){media=document.createElement('video');media.controls=true;media.playsInline=true;media.muted=true;media.loop=true;media.autoplay=true;media.preload='auto';media.setAttribute('aria-label',`Video ${i+1}`)}
+  else{media=document.createElement('img');media.alt=`Fotografía ${i+1}`}
+  if(item.file){const url=URL.createObjectURL(item.file);memoryUrls.push(url);media.src=url;}else media.src=item.src;
+  const label=document.createElement('span');label.textContent=`${isVideo?'VIDEO':'FOTO'} ${String(i+1).padStart(2,'0')}`;
+  card.append(media,label);photoGrid.append(card);
+  if(isVideo){const play=media.play();if(play&&play.catch)play.catch(()=>{});}
+ });
+ photoCount.textContent=`${Math.min(items.length,12)} / 12 RECUERDOS${items.length>12?' — SOLO SE MUESTRAN LOS PRIMEROS 12':''}`;
+}
+renderMemories(embeddedMemories);
+photoInput.addEventListener('change',()=>{const selected=[...photoInput.files].filter(file=>file.type.startsWith('video/'));renderMemories(selected.map(file=>({file})));});
+const song=document.getElementById('song'),cassette=document.getElementById('cassette'),hint=document.getElementById('audioHint'),viz=document.getElementById('visualizer');for(let i=0;i<42;i++){const bar=document.createElement('i');viz.append(bar)}
+let raf;function startVisualizer(){const bars=[...viz.children];cancelAnimationFrame(raf);function frame(){bars.forEach((b,i)=>{const h=8+Math.abs(Math.sin(Date.now()/170+i*.7))*48;b.style.height=h+'px'});raf=requestAnimationFrame(frame)}frame()}
+song.addEventListener('play',()=>{cassette.classList.add('playing');startVisualizer()});song.addEventListener('pause',()=>{cassette.classList.remove('playing');cancelAnimationFrame(raf);[...viz.children].forEach(b=>b.style.height='5px')});song.addEventListener('error',()=>{hint.textContent='No se encontró sabanas-blancas.mp3. Comprueba que esté junto al archivo HTML.'});
+song.addEventListener('canplay',()=>{hint.textContent='Canción lista. Pulsa reproducir para escucharla.'});
+
+const opening=document.getElementById('opening');
+// El MP3 se carga desde la misma carpeta que este HTML.
+song.src='./sabanas-blancas.mp3';
+song.load();
+document.getElementById('enterWithMusic').addEventListener('click',async()=>{
+ const err=document.getElementById('openingError');
+ const btn=document.getElementById('enterWithMusic');
+ btn.disabled=true;btn.textContent='♫　INICIANDO…';
+ try{
+  await song.play();
+  opening.classList.add('leaving');
+  setTimeout(()=>opening.remove(),850);
+ }catch(e){
+  btn.disabled=false;btn.textContent='♫　INTENTAR DE NUEVO';
+  err.textContent='No se pudo iniciar el audio. Verifica que sabanas-blancas.mp3 esté en esta misma carpeta.';
+  hint.textContent='Error al reproducir: '+(e && e.message ? e.message : 'archivo no disponible');
+ }
+});
+
+let secretClicks=0,secretTimer;document.getElementById('secret').addEventListener('click',()=>{secretClicks++;clearTimeout(secretTimer);secretTimer=setTimeout(()=>secretClicks=0,2200);if(secretClicks>=5){document.getElementById('secretModal').classList.add('show');secretClicks=0}});
+document.getElementById('secretClose').onclick=()=>document.getElementById('secretModal').classList.remove('show');document.getElementById('secretModal').addEventListener('click',e=>{if(e.target.id==='secretModal')e.currentTarget.classList.remove('show')});
+</script>
+</body></html>
